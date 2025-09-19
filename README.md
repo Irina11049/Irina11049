@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Irina! 👋
 
-<!--
-**Irina11049/Irina11049** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring **Frontend Developer** passionate about building clean, responsive, and user-friendly web interfaces. I'm currently deepening my knowledge of modern JavaScript and frontend frameworks.
 
-Here are some ideas to get you started:
+## 🛠️ My Toolkit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** HTML5, CSS3, JavaScript (ES6+)
+- **Layout & Styling:** Responsive Design (Flexbox, CSS Grid), Bootstrap
+- **Tools & Practices:** Git, GitHub, VS Code, Figma
+- **Currently Learning:** LESS, SASS, Node.js
+
+## 🌱 What I'm Up To
+
+- Sharpening my skills by building personal projects.
+- Learning best practices in clean code and web performance.
+- Looking for opportunities to contribute to open-source projects.
+
+## 📫 Let's Connect!
+
+I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
