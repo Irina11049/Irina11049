@@ -18,4 +18,4 @@ I'm an aspiring **Frontend Developer** passionate about building clean, responsi
 ## 📫 Let's Connect!
 
 I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
-Portfolio: https://irina11049.github.io/tour-in-Iceland/
+- **Portfolio:** https://irina11049.github.io/tour-in-Iceland/
